@@ -4849,27 +4849,6 @@
   <ad>
     <sellerName>Duramotion</sellerName>
     <categoryId>2622</categoryId>
-    <title>9x Solar Edge P300</title>
-    <description>&lt;p&gt;Solar Edge P300&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Merk:&lt;/strong&gt; Solar Edge&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Model:&lt;/strong&gt; P300&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Voorraad:&lt;/strong&gt; 9 stuks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;De prijs is &lt;strong&gt;per stuk, incl. 21% btw&lt;/strong&gt;. Bieden vanaf dit bedrag. &lt;strong&gt;De prijs is onderhandelbaar&lt;/strong&gt;, doe gerust een voorstel.&lt;/p&gt;&lt;p&gt;Er zijn &lt;strong&gt;9 stuks&lt;/strong&gt;. De hele partij in één keer kopen kan ook.&lt;/p&gt;&lt;p&gt;Ophalen in Hoensbroek (6433 KG) of verzenden in overleg. Verkoop door Duramotion B.V., zakelijke restpartijen zonne-energie.&lt;/p&gt;</description>
-    <price>1694</price>
-    <priceType>BIDDING_FROM</priceType>
-    <media>
-      <image url="https://www.europe-solarstore.com/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/s/o/solaredge_p300_power_optimizer.jpg"/>
-    </media>
-    <shippingOptions>
-      <shippingOption><shippingType>PICKUP</shippingType><location>6433KG</location></shippingOption>
-    </shippingOptions>
-    <phoneNumber>0633339406</phoneNumber>
-    <emailAdvertiser>true</emailAdvertiser>
-    <status>PAUSED</status>
-    <vendorId>DM-0150</vendorId>
-    <microTip>9 stuks</microTip>
-    <productType>Doe-het-zelf en Verbouw &gt; Zonnepanelen en Toebehoren</productType>
-    <brand>Solar Edge</brand>
-  </ad>
-  <ad>
-    <sellerName>Duramotion</sellerName>
-    <categoryId>2622</categoryId>
     <title>6x Solar Edge P370</title>
     <description>&lt;p&gt;Solar Edge P370&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Merk:&lt;/strong&gt; Solar Edge&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Model:&lt;/strong&gt; P370&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Voorraad:&lt;/strong&gt; 6 stuks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;De prijs is &lt;strong&gt;per stuk, incl. 21% btw&lt;/strong&gt;. Bieden vanaf dit bedrag. &lt;strong&gt;De prijs is onderhandelbaar&lt;/strong&gt;, doe gerust een voorstel.&lt;/p&gt;&lt;p&gt;Er zijn &lt;strong&gt;6 stuks&lt;/strong&gt;. De hele partij in één keer kopen kan ook.&lt;/p&gt;&lt;p&gt;Ophalen in Hoensbroek (6433 KG) of verzenden in overleg. Verkoop door Duramotion B.V., zakelijke restpartijen zonne-energie.&lt;/p&gt;</description>
     <price>2668</price>
@@ -4892,8 +4871,8 @@
   <ad>
     <sellerName>Duramotion</sellerName>
     <categoryId>2622</categoryId>
-    <title>3x Solar Edge P405</title>
-    <description>&lt;p&gt;Solar Edge P405&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Merk:&lt;/strong&gt; Solar Edge&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Model:&lt;/strong&gt; P405&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Voorraad:&lt;/strong&gt; 3 stuks&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;De prijs is &lt;strong&gt;per stuk, incl. 21% btw&lt;/strong&gt;. Bieden vanaf dit bedrag. &lt;strong&gt;De prijs is onderhandelbaar&lt;/strong&gt;, doe gerust een voorstel.&lt;/p&gt;&lt;p&gt;Er zijn &lt;strong&gt;3 stuks&lt;/strong&gt;. De hele partij in één keer kopen kan ook.&lt;/p&gt;&lt;p&gt;Ophalen in Hoensbroek (6433 KG) of verzenden in overleg. Verkoop door Duramotion B.V., zakelijke restpartijen zonne-energie.&lt;/p&gt;</description>
+    <title>1x Solar Edge P405</title>
+    <description>&lt;p&gt;Solar Edge P405&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Merk:&lt;/strong&gt; Solar Edge&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Model:&lt;/strong&gt; P405&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Voorraad:&lt;/strong&gt; 1 stuk&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;De prijs is &lt;strong&gt;per stuk, incl. 21% btw&lt;/strong&gt;. Bieden vanaf dit bedrag. &lt;strong&gt;De prijs is onderhandelbaar&lt;/strong&gt;, doe gerust een voorstel.&lt;/p&gt;&lt;p&gt;Ophalen in Hoensbroek (6433 KG) of verzenden in overleg. Verkoop door Duramotion B.V., zakelijke restpartijen zonne-energie.&lt;/p&gt;</description>
     <price>2897</price>
     <priceType>BIDDING_FROM</priceType>
     <media>
@@ -4906,7 +4885,7 @@
     <emailAdvertiser>true</emailAdvertiser>
     <status>PAUSED</status>
     <vendorId>DM-0152</vendorId>
-    <microTip>3 stuks</microTip>
+    <microTip>1 stuk</microTip>
     <productType>Doe-het-zelf en Verbouw &gt; Zonnepanelen en Toebehoren</productType>
     <brand>Solar Edge</brand>
   </ad>
